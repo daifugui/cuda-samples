@@ -327,6 +327,14 @@ Samples that demonstrate performance optimization.
 ### [7. libNVVM](./Samples/7_libNVVM/README.md)
 Samples that demonstrate the use of libNVVVM and NVVM IR.
 
+## Financial Computing Guide
+
+For developers interested in using CUDA for financial applications and revenue-generating opportunities, see the [Financial Computing Guide](./FINANCIAL_COMPUTING_GUIDE.md). This guide provides an overview of how GPU acceleration can be applied to computational finance, including:
+- Overview of financial samples in this repository
+- Practical applications for quantitative trading, risk management, and portfolio optimization
+- Performance benchmarks and best practices
+- Getting started with financial computing using CUDA
+
 ## Dependencies
 
 Some CUDA Samples rely on third-party applications and/or libraries, or features provided by the CUDA Toolkit and Driver, to either build or execute. These dependencies are listed below.
